@@ -1,0 +1,5 @@
+{
+  "name": "Snack Achkid",
+  "description": "مطعم سناك أشيد - قائمة الطعام والطلبات عبر الواتساب",
+  "requestFramePermissions": ["geolocation"]
+}
